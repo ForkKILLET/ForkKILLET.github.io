@@ -1,6 +1,3 @@
-blog:
-  blogTitle: ForkKILLET's Blog
-  dataEndpoint: https://icelava.top/FkLog
-
-dev:
-  dataDir: ./data
+data:
+  endpoint: https://icelava.top/FkLog
+  localDir: ./data
