@@ -8,6 +8,8 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - uses: actions/checkout@v4
@@ -19,17 +21,18 @@ jobs:
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v3
-        with:
-          version: 10.x.x
 
       - name: Export Albaz site
         run: |
-          pnpm install
-          pnpm export
+          pnpm install --frozen-lockfile
+          pnpm export --config albaz.deploy.yaml
 
       - name: Deploy to GitHub Pages
         uses: crazy-max/ghaction-github-pages@v4
         with:
           build_dir: ./dist
+          fqdn: icelava.top
+          jekyll: false
+          keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
