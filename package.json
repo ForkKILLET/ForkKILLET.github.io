@@ -10,16 +10,9 @@
     "preview:static": "albaz preview --data-mode static"
   },
   "devDependencies": {
-    "@albaz/cli": "file:vendor/albaz-cli-0.2.0.tgz",
-    "@albaz/frontend": "file:vendor/albaz-frontend-0.2.0.tgz",
+    "@albaz/cli": "link:.albaz/packages/cli",
+    "@albaz/frontend": "link:.albaz/packages/frontend",
     "vite": "^7.3.6"
-  },
-  "pnpm": {
-    "overrides": {
-      "@albaz/schema": "file:vendor/albaz-schema-0.2.0.tgz",
-      "@albaz/admin-core": "file:vendor/albaz-admin-core-0.1.0.tgz",
-      "@albaz/admin-cli": "file:vendor/albaz-admin-cli-0.1.0.tgz"
-    }
   },
   "packageManager": "pnpm@10.17.1"
 }
