@@ -1,3 +1,12 @@
 data:
   endpoint: https://icelava.top/FkLog
   localDir: ./data
+  dev: static
+  preview: static
+  build: remote
+git:
+  autoCommit: true
+deployment:
+  using: git
+typst:
+  render: browser

@@ -41,7 +41,7 @@ jobs:
       - name: Export Albaz site
         run: |
           pnpm install --frozen-lockfile
-          pnpm export --config albaz.deploy.yaml
+          pnpm export
 
       - name: Deploy to GitHub Pages
         uses: crazy-max/ghaction-github-pages@v4
