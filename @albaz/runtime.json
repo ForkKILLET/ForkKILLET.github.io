@@ -1,4 +1,7 @@
 {
   "version": 1,
-  "dataEndpoint": "https://icelava.top/FkLog"
+  "dataEndpoint": "https://icelava.top/FkLog",
+  "typst": {
+    "render": "browser"
+  }
 }
